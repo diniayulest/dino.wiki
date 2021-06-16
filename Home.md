@@ -1,1 +1,1 @@
-Welcome to the dino wiki!
+* [How to install](./How-to-Install)
